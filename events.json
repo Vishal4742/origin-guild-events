@@ -13,13 +13,39 @@
     "approval": true
   },
   {
+    "id": "claude-jb8y",
+    "evt": "evt-lpSwijeSXTPKq11",
+    "title": "Bhopal | Claude for Founders Meetup and Workshop",
+    "start": "2026-12-13T12:00:00.000Z",
+    "end": "2026-12-13T14:30:00.000Z",
+    "where": "Bhopal, Madhya Pradesh",
+    "hosts": "Aniket Sahu · Claude Community Events",
+    "desc": "Calling all founders and builders in Bhopal! Startups are changing fast and Claude is a big part of that shift. Founders are shipping faster, small teams are doing the work of big ones and new ideas are turning into products in days, not months. So we are bringing Bhopal's startup community together for an evening…",
+    "cover": "https://images.lumacdn.com/api-uploads/r8/6bbc6699-5c16-452e-a7a7-38730bc647bc.png",
+    "url": "https://luma.com/claude-jb8y",
+    "approval": true
+  },
+  {
+    "id": "claude-064n",
+    "evt": "evt-L5j0wiSzUOWqudU",
+    "title": "Bhopal | Claude Code Workshop",
+    "start": "2026-12-16T11:30:00.000Z",
+    "end": "2026-12-16T14:30:00.000Z",
+    "where": "Bhopal, Madhya Pradesh",
+    "hosts": "Aniket Sahu · Claude Community Events",
+    "desc": "Claude Code lets developers turn ideas into working projects faster than ever, right from the terminal. This workshop is your chance to try it hands-on. We are bringing together passionate developers from across Bhopal to learn Claude Code by building with it. We will start with a quick walkthrough of how it works…",
+    "cover": "https://images.lumacdn.com/api-uploads/xo/0cec4034-78c1-47ae-84e7-a5a35d5d3751.png",
+    "url": "https://luma.com/claude-064n",
+    "approval": true
+  },
+  {
     "id": "claude-dw2f",
     "evt": "evt-M0Q3oA3y6F98kCO",
     "title": "Claude AI for Creators and Filmmakers Bhopal | Claude Workshop",
     "start": "2026-12-19T12:00:00.000Z",
     "end": "2026-12-19T14:00:00.000Z",
     "where": "Online",
-    "hosts": "Aniket Sahu · Claude Community Events",
+    "hosts": "Aniket Sahu, Arun Chandel · Claude Community Events",
     "desc": "Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!CLAUDE AI FOR CREATORS AND FILMMAKERS: FROM IDEA TO AUDIENCE Hosted at the invitation of the PIFFI (People's International Film Festival of India) team. PIFFI runs 17–20 December 2026 at Ravindra Bhawan and…",
     "cover": "https://images.lumacdn.com/api-uploads/no/e38eb351-da18-4feb-aaff-e9c99a830bd9.png",
     "url": "https://luma.com/claude-dw2f",
@@ -44,7 +70,7 @@
     "title": "Cafe Compute Meetup: Kolkata",
     "start": "2026-12-20T11:30:00.000Z",
     "end": "2026-12-20T14:00:00.000Z",
-    "where": "Kolkata, West Bengal",
+    "where": "Dakshindari, Kolkata, West Bengal",
     "hosts": "Aniket Sahu, Diyi Zhu · Personal",
     "desc": "Cafe Compute Meetup: KolkataCerebras is excited to present Cafe Compute Meetup in Kolkata, hosted by Cerebras Ambassador Aniket Sahu. Enjoy the fast vibes, great food, cool people and more. Join us for a relaxed, in-person meetup for developers, founders, students and AI enthusiasts who are curious about building…",
     "cover": "https://images.lumacdn.com/uploads/a6/cee9b215-684e-46ab-aee1-5cd9f0f8937a.png",
@@ -62,6 +88,19 @@
     "desc": "Cafe Compute Meetup: IndoreCerebras is excited to present Cafe Compute Meetup in Indore, hosted by Cerebras Ambassador Aniket Sahu. Enjoy the fast vibes, great food, cool people and more. Join us for a relaxed, in-person meetup for developers, founders, students and AI enthusiasts who are curious about building…",
     "cover": "https://images.lumacdn.com/uploads/a6/cee9b215-684e-46ab-aee1-5cd9f0f8937a.png",
     "url": "https://luma.com/mfw96c0u",
+    "approval": true
+  },
+  {
+    "id": "claude-y475",
+    "evt": "evt-rZY6Mfg8UhqSDc9",
+    "title": "Claude Community Bhopal - Year End Meetup",
+    "start": "2026-12-30T13:00:00.000Z",
+    "end": "2026-12-30T15:00:00.000Z",
+    "where": "Bhopal, Madhya Pradesh",
+    "hosts": "Aniket Sahu · Claude Community Events",
+    "desc": "A celebration of everything the community has built and learned this year - not a regular session. What to expect - A look back at everything done together this year An interactive session where the room makes the calls on using Claude Shout-outs to community members who made it happen Time to meet, connect and…",
+    "cover": "https://images.lumacdn.com/api-uploads/c7/4caa9514-a1e4-4e6b-acc5-64b71af0b655.png",
+    "url": "https://luma.com/claude-y475",
     "approval": true
   }
 ]
