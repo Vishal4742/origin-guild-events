@@ -1,18 +1,5 @@
 [
   {
-    "id": "claude-m3ex",
-    "evt": "evt-N1btN1vJnOVOEc8",
-    "title": "Bhopal | Claude for Chartered Accountants Meetup",
-    "start": "2026-12-06T12:00:00.000Z",
-    "end": "2026-12-06T14:00:00.000Z",
-    "where": "Online",
-    "hosts": "Aniket Sahu · Claude Community Events",
-    "desc": "Claude for Chartered Accountants: Finance Professionals Meetup | Claude Community Bhopal Every year-end, audit season and GST deadline, finance professionals spend hours on work that’s important but repetitive: reading circulars, reconciling ledgers, drafting notices and preparing working papers. AI is starting to…",
-    "cover": "https://images.lumacdn.com/api-uploads/u7/6a9c0149-3ce1-4be5-aaae-cbf1134e44b9.png",
-    "url": "https://luma.com/claude-m3ex",
-    "approval": true
-  },
-  {
     "id": "claude-jb8y",
     "evt": "evt-lpSwijeSXTPKq11",
     "title": "Bhopal | Claude for Founders Meetup and Workshop",
@@ -36,6 +23,19 @@
     "desc": "Claude Code lets developers turn ideas into working projects faster than ever, right from the terminal. This workshop is your chance to try it hands-on. We are bringing together passionate developers from across Bhopal to learn Claude Code by building with it. We will start with a quick walkthrough of how it works…",
     "cover": "https://images.lumacdn.com/api-uploads/xo/0cec4034-78c1-47ae-84e7-a5a35d5d3751.png",
     "url": "https://luma.com/claude-064n",
+    "approval": true
+  },
+  {
+    "id": "6efkjioh",
+    "evt": "evt-MtiAFSOnKTiF9UU",
+    "title": "Cafe Compute Meetup: Jabalpur",
+    "start": "2026-12-17T12:30:00.000Z",
+    "end": "2026-12-17T15:00:00.000Z",
+    "where": "Jabalpur, Madhya Pradesh",
+    "hosts": "Aniket Sahu, Diyi Zhu · Personal",
+    "desc": "Cafe Compute Meetup: JabalpurCerebras is excited to present Cafe Compute Meetup in Jabalpur, hosted by Cerebras Ambassador Aniket Sahu. Enjoy the fast vibes, great food, cool people and more. Join us for a relaxed, in-person meetup for developers, founders, students and AI enthusiasts who are curious about building…",
+    "cover": "https://images.lumacdn.com/uploads/a6/cee9b215-684e-46ab-aee1-5cd9f0f8937a.png",
+    "url": "https://luma.com/6efkjioh",
     "approval": true
   },
   {
