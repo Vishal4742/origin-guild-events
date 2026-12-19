@@ -1,39 +1,13 @@
 [
   {
-    "id": "claude-064n",
-    "evt": "evt-L5j0wiSzUOWqudU",
-    "title": "Bhopal | Claude Code Workshop",
-    "start": "2026-12-16T11:30:00.000Z",
-    "end": "2026-12-16T14:30:00.000Z",
-    "where": "Habibgabj, Bhopal, Madhya Pradesh",
-    "hosts": "Aniket Sahu · Claude Community Events",
-    "desc": "Claude Code lets developers turn ideas into working projects faster than ever, right from the terminal. This workshop is your chance to try it hands-on. We are bringing together passionate developers from across Bhopal to learn Claude Code by building with it. We will start with a quick walkthrough of how it works…",
-    "cover": "https://images.lumacdn.com/api-uploads/xo/0cec4034-78c1-47ae-84e7-a5a35d5d3751.png",
-    "url": "https://luma.com/claude-064n",
-    "approval": true
-  },
-  {
-    "id": "claude-kfru",
-    "evt": "evt-ygmDNQfzT6G49Sb",
-    "title": "Bhopal | Claude Code Build Day",
-    "start": "2026-12-17T12:00:00.000Z",
-    "end": "2026-12-17T16:00:00.000Z",
-    "where": "DB City Mall, Bhopal, Madhya Pradesh",
-    "hosts": "Aniket Sahu · Claude Community Events",
-    "desc": "Fable 5.2 and Mythos 5.2 is here. Let’s see what it can do. Join us for the Claude Build Day, a hands-on evening by Claude Community Bhopal for developers, builders, students and AI enthusiasts. Build Days happen in cities around the world right after Anthropic ships a new Claude model, so builders everywhere get…",
-    "cover": "https://images.lumacdn.com/api-uploads/t4/b0210282-3212-4c39-b658-e5091e373acf.png",
-    "url": "https://luma.com/claude-kfru",
-    "approval": true
-  },
-  {
     "id": "claude-dw2f",
     "evt": "evt-M0Q3oA3y6F98kCO",
     "title": "Claude AI for Creators and Filmmakers Bhopal | Claude Workshop",
     "start": "2026-12-19T09:30:00.000Z",
     "end": "2026-12-19T12:00:00.000Z",
-    "where": "Online",
+    "where": "Peoples Campus, Bhopal, Madhya Pradesh",
     "hosts": "Aniket Sahu, Arun Chandel · Claude Community Events",
-    "desc": "Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!CLAUDE AI FOR CREATORS AND FILMMAKERS: FROM IDEA TO AUDIENCE Hosted at the invitation of the PIFFI (People's International Film Festival of India) team. PIFFI runs 17–20 December 2026 at Ravindra Bhawan and…",
+    "desc": "CLAUDE AI FOR CREATORS AND FILMMAKERS: FROM IDEA TO AUDIENCE Hosted at the invitation of the PIFFI (People's International Film Festival of India) team. PIFFI runs 17–20 December 2026 at Peoples's Auditorium, Bhopal, focused on building bridges between cinema and technology including a Best AI Assisted Film award…",
     "cover": "https://images.lumacdn.com/api-uploads/no/e38eb351-da18-4feb-aaff-e9c99a830bd9.png",
     "url": "https://luma.com/claude-dw2f",
     "approval": true
